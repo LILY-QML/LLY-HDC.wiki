@@ -1,0 +1,7 @@
+subsystem module
+================
+
+.. automodule:: subsystem
+   :members:
+   :undoc-members:
+   :show-inheritance:

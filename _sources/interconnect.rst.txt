@@ -1,0 +1,7 @@
+interconnect module
+===================
+
+.. automodule:: interconnect
+   :members:
+   :undoc-members:
+   :show-inheritance:
