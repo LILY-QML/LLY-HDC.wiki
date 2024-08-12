@@ -1,7 +1,7 @@
-circuit module
-==============
+main module
+===========
 
-.. automodule:: circuit
+.. automodule:: main
    :members:
    :undoc-members:
    :show-inheritance:
